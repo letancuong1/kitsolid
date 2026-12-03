@@ -3,7 +3,7 @@ const menu = document.querySelector('.guide-nav');
 const links = [...menu.querySelectorAll('[data-lesson]')];
 const filter = document.querySelector('#topic-filter');
 const compactMenu = document.querySelector('#compact-menu');
-const video = document.querySelector('.guided-video video');
+const videos = document.querySelectorAll('.guided-video video');
 
 function normalizeTerm(text) {
   return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
@@ -26,7 +26,9 @@ filter.addEventListener('input', filterLessons);
 function showLesson(id, moveFocus) {
   const active = document.getElementById(id);
   if (!active?.classList.contains('lesson')) return;
-  if (id !== 'kiem-tra') video.pause();
+  for (const video of videos) {
+    if (!active.contains(video)) video.pause();
+  }
   for (const lesson of lessons) lesson.hidden = lesson !== active;
   for (const link of links) {
     if (link.dataset.lesson === id) link.setAttribute('aria-current', 'page');
@@ -63,6 +65,7 @@ window.addEventListener('hashchange', restoreChapter);
 
 for (const button of document.querySelectorAll('[data-seconds]')) {
   button.addEventListener('click', () => {
+    const video = button.closest('.guided-video').querySelector('video');
     const seconds = Number(button.dataset.seconds);
     const seek = () => { video.currentTime = seconds; };
     if (video.readyState >= 1) seek();
