@@ -1,0 +1,70 @@
+﻿THỎA THUẬN SỬ DỤNG PHẦN MỀM KITSOLID
+======================================
+
+Bằng việc cài đặt và sử dụng phần mềm KitSolid ("Phần mềm"), bạn đồng ý
+với các điều khoản dưới đây.
+
+1. PHẠM VI CẤP PHÉP
+   - Giấy phép được cấp cho ĐÚNG một máy tính, gắn với "mã máy" sinh ra từ
+     phần cứng (UUID mainboard, serial mainboard, CPU) và đúng thời hạn ghi
+     trong pass kích hoạt hoặc trong trang quản trị của nhà cung cấp.
+   - Phần mềm phải được kích hoạt bằng pass do nhà cung cấp cấp trước khi
+     sử dụng. Không có chế độ dùng thử trong bản này.
+   - Một giấy phép được dùng cho một người dùng trên máy đó. Không chia sẻ
+     pass, không cài cho máy thứ hai nếu chưa mua thêm.
+
+2. DỮ LIỆU THU THẬP ĐỂ QUẢN LÝ BẢN QUYỀN
+   - Phần mềm gửi tới máy chủ quản trị của nhà cung cấp: mã máy (chuỗi băm
+     một chiều từ thông tin phần cứng), mã cài đặt, phiên bản phần mềm,
+     thời điểm kết nối và địa chỉ IP.
+   - Mục đích: xác thực giấy phép, gia hạn, thu hồi và hỗ trợ kỹ thuật.
+   - Phần mềm KHÔNG gửi nội dung mô hình, bản vẽ, tên khách hàng hay dữ liệu
+     sản xuất của người dùng.
+   - Người dùng có thể yêu cầu xem hoặc xoá dữ liệu quản lý bản quyền bằng
+     cách liên hệ nhà cung cấp.
+
+3. HẠN CHẾ
+   - Không sao chép, bán lại, cho thuê, phân phối Phần mềm hoặc pass.
+   - Đối với các thành phần độc quyền của KitSolid, người dùng không được
+     tháo gỡ, dịch ngược, sửa đổi, làm rối lại mã hoặc tạo sản phẩm phái
+     sinh, trừ khi được nhà phát hành cho phép bằng văn bản hoặc pháp luật
+     áp dụng cho phép thực hiện hành vi đó bất kể hạn chế trong thỏa thuận.
+   - Hạn chế dịch ngược áp dụng cả khi người dùng nhờ người khác thực hiện
+     hoặc dùng công cụ tự động, kể cả trí tuệ nhân tạo (AI). Việc gửi tệp
+     thực thi, bytecode hoặc đoạn mã cho dịch vụ AI để khôi phục mã nguồn
+     hay suy ra thuật toán từ mã thuộc phạm vi hạn chế này. Dịch ngược
+     trái phép có thể xâm phạm quyền tác giả theo pháp luật áp dụng.
+   - Không dùng Phần mềm để vi phạm pháp luật hoặc xâm phạm quyền của
+     bên thứ ba.
+
+4. QUYỀN SỞ HỮU
+   Phần mềm và mã nguồn thuộc quyền sở hữu của tác giả/nhà phát hành.
+   Các thư viện mã nguồn mở đi kèm được cấp phép theo giấy phép riêng,
+   ghi trong tệp THIRD-PARTY NOTICES.
+
+5. CẬP NHẬT VÀ HỖ TRỢ
+   - Bản cập nhật trong thời hạn giấy phép được cung cấp theo chính sách
+     của nhà phát hành.
+   - Hỗ trợ kỹ thuật qua kênh liên hệ của nhà cung cấp.
+   - Thời gian hỗ trợ: giờ làm việc, trừ ngày lễ.
+
+6. BẢO HÀNH
+   Phần mềm được cung cấp "NGUYÊN TRẠNG". Nhà phát hành không bảo đảm
+   Phần mềm phù hợp với mọi quy trình sản xuất cụ thể. Người dùng chịu
+   trách nhiệm kiểm tra kết quả trước khi đưa vào sản xuất.
+
+7. GIỚI HẠN TRÁCH NHIỆM
+   Trong phạm vi pháp luật cho phép, nhà phát hành không chịu trách nhiệm
+   với thiệt hại gián tiếp, mất dữ liệu, mất lợi nhuận phát sinh từ việc
+   dùng Phần mềm. Tổng trách nhiệm không vượt quá số tiền đã trả cho
+   giấy phép.
+
+8. CHẤM DỨT
+   Giấy phép chấm dứt khi hết hạn, khi vi phạm điều khoản, hoặc khi người
+   dùng gỡ cài đặt. Khi chấm dứt, phải ngừng sử dụng và xoá Phần mềm.
+
+9. LUẬT ÁP DỤNG
+   Thỏa thuận này điều chỉnh bởi pháp luật Việt Nam. Tranh chấp được giải
+   quyết tại cơ quan có thẩm quyền Việt Nam.
+
+Nếu không đồng ý, hãy thoát trình cài đặt hoặc ngừng sử dụng bản portable.

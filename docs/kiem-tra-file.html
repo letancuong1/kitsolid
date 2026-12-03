@@ -1,0 +1,36 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kiểm tra hồ sơ SOLIDWORKS · Hướng dẫn KitSolid</title><meta name="description" content="Hướng dẫn chọn bộ kiểm tra, quét cả cụm lắp và đọc kết quả Quét sâu trong KitSolid Desktop."><link rel="stylesheet" href="kitsolid.css"><link rel="stylesheet" href="quet/guide.css"><script defer src="guide-motion.js"></script><body class="scan-guide">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mark" viewBox="0 0 36 36"><path fill="currentColor" stroke="none" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10m-5-17 9 5"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1zm0 0v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="draw" viewBox="0 0 24 24"><path d="M3 4h18v16H3zm3 3h5v5H6zm8 0h4m-4 3h4M6 16h12"/></symbol>
+<symbol id="scan" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6m-8-9 3 3 6-7"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><path d="M3 4h18v16H3zm0 10h9V4m0 6h9m-5 0v10"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-26 12 12)"/><circle cx="12" cy="12" r="2"/></symbol>
+</svg><header class="mast"><div class="wrap navrow"><a class="brand" href="index.html" aria-label="KitSolid, trang chủ"><span class="brandmark"><svg aria-hidden="true"><use href="#mark"/></svg></span><b>KitSolid</b></a><nav aria-label="Điều hướng chính"><a href="index.html#tinh-nang">Công cụ</a><a href="huong-dan.html#kiem-tra">Hướng dẫn</a><a href="index.html#mo-hinh">Mô hình 3D</a></nav><a class="button navdl" href="https://github.com/letancuong1/kitsolid/releases/latest/download/KitSolid_V7_Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Tải KitSolid</a></div></header><main>
+<section class="scan-hero"><div class="spread"><div><small><img src="quet/scan-line.svg" alt=""> KIỂM TRA FILE</small><h1>Rà soát cả cụm lắp<br><em>trước khi phát hành.</em></h1><p>Một chi tiết thiếu bản vẽ cũng có thể làm cả bộ hồ sơ phải gửi lại. Quét nhiều file cùng lúc để biết file nào sai tên, thiếu bản vẽ hay thiếu người kiểm tra.</p><div class="start-options"><a class="button primary" href="huong-dan.html#kiem-tra">Xem video có thuyết minh</a><a class="button ghost" href="#thao-tac">Xem các bước bằng ảnh</a></div></div><figure class="sample walkthrough"><div class="cap"><span>KẾT QUẢ QUÉT SÂU</span><span>BBQ-demo</span></div><a class="guide-image" href="quet/deep.webp" target="_blank" rel="noopener" aria-label="Phóng to hình hướng dẫn"><img src="quet/deep.webp" data-motion="quet/deep-motion.webp" data-still="quet/deep.webp" alt="Các bước đọc kết quả quét sâu và xuất báo cáo" loading="lazy"></a><figcaption><strong>5 file</strong> trong cụm <i></i><strong>7 mục</strong> đã kiểm tra<button class="motion-control" type="button" hidden>Phát ảnh động</button></figcaption></figure></div></section>
+<div class="content" id="thao-tac"><small><img src="quet/layers.svg" alt=""> HƯỚNG DẪN THAO TÁC</small><h2>Từ chọn hồ sơ đến đọc kết quả</h2><p class="intro">Theo dõi một lượt kiểm tra thực tế với cụm lắp BBQ. Chọn từng bước để xem giao diện tương ứng.</p><div class="walk"><div id="steps">
+<button data-img="group0" aria-pressed="true"><span>01</span><div><strong>Chọn phạm vi và bộ kiểm tra</strong><p>Vào Kiểm tra file, chọn cụm lắp hoặc thư mục. Mở Bộ kiểm tra, chọn Phát hành và tích các mục cần rà soát. Bật Gồm thư mục con nếu hồ sơ nằm ở nhiều cấp.</p></div></button>
+<button data-img="quick" aria-pressed="false"><span>02</span><div><strong>Xem kết quả quét nhanh</strong><p>KitSolid đọc danh sách file. Trong cụm BBQ, lượt này phát hiện 4 lỗi thiếu bản vẽ đi kèm và 5 cảnh báo về quy ước đặt tên.</p></div></button>
+<button data-img="deep" aria-pressed="false"><span>03</span><div><strong>Quét sâu và xuất báo cáo</strong><p>Trên Desktop đã cập nhật, bấm Quét sâu cạnh Xuất báo cáo. KitSolid kết nối SOLIDWORKS hoặc khởi động phiên nền. Chọn dòng lỗi để xem thuộc tính thiếu và gợi ý sửa, rồi xuất báo cáo.</p></div></button></div><figure class="detail walkthrough"><a class="guide-image" id="full" href="quet/group0.webp" target="_blank" rel="noopener" aria-label="Phóng to hình hướng dẫn"><img src="quet/group0.webp" data-motion="quet/group0-motion.webp" data-still="quet/group0.webp" alt="Bộ kiểm tra Phát hành và thuộc tính bắt buộc" loading="lazy"></a><figcaption><span id="caption">Bộ kiểm tra Phát hành</span><button class="motion-control" type="button" hidden>Phát ảnh động</button><a id="zoom" href="quet/group0.webp">Phóng to</a></figcaption></figure></div></div>
+<section class="film" id="video"><div class="content"><small>VIDEO THỰC HÀNH</small><h2>Xem trọn lượt quét cụm BBQ</h2><p>Trong ví dụ này, quét sâu phát hiện thêm 5 file thiếu thông tin “Người vẽ” và “Kiểm tra”.</p><video controls playsinline preload="none" poster="quet/deep.webp" src="quet/demo.mp4"></video></div></section></main><footer><div class="wrap"><a href="huong-dan.html#kiem-tra">Về hướng dẫn KitSolid</a></div></footer><script>
+const labels={group0:"Bộ kiểm tra Phát hành",quick:"Quét nhanh · 4 lỗi và 5 cảnh báo",deep:"Quét sâu · 9 lỗi và 5 cảnh báo"};
+
+const buttons = document.querySelectorAll('[data-img]');
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+    const key = button.dataset.img;
+    const figure = document.querySelector('.detail');
+    const img = figure.querySelector('img');
+    img.dataset.still = 'quet/' + key + '.webp';
+    img.dataset.motion = 'quet/' + key + '-motion.webp';
+    img.alt = labels[key];
+    figure.querySelector('#caption').textContent = labels[key];
+    figure.dispatchEvent(new Event('guide-source-change'));
+  });
+}
+</script></body></html>
