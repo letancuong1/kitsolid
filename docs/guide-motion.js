@@ -4,16 +4,17 @@ for (const figure of document.querySelectorAll('.walkthrough')) {
   const image = figure.querySelector('img[data-motion]');
   const toggle = figure.querySelector('.motion-control');
   const links = figure.querySelectorAll('.guide-image, #zoom');
+  if (!image || !toggle) continue;
   let userChoice;
   function renderGuideImage() {
-    const playing = userChoice ?? !motionPreference.matches;
+    const playing = userChoice ?? false;
     const path = playing ? image.dataset.motion : image.dataset.still;
     image.src = path;
     for (const link of links) link.href = path;
     toggle.textContent = playing ? 'Xem ảnh tĩnh' : 'Phát ảnh động';
   }
   toggle.addEventListener('click', () => {
-    userChoice = !(userChoice ?? !motionPreference.matches);
+    userChoice = !(userChoice ?? false);
     renderGuideImage();
   });
   figure.addEventListener('guide-source-change', renderGuideImage);

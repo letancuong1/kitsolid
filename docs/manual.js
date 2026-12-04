@@ -73,3 +73,26 @@ for (const button of document.querySelectorAll('[data-seconds]')) {
     video.play().catch(() => video.focus());
   });
 }
+
+const imageView = document.querySelector('#image-view');
+const pane = imageView.querySelector('.image-pane');
+const enlarged = pane.querySelector('img');
+const scaleButton = imageView.querySelector('.image-scale');
+scaleButton.addEventListener('click', () => {
+  const original = pane.classList.toggle('original');
+  scaleButton.textContent = original ? 'Vừa màn hình' : 'Cỡ gốc';
+});
+imageView.setAttribute('aria-label', 'Xem hình hướng dẫn');
+imageView.querySelector('.image-close').addEventListener('click', () => imageView.close());
+document.addEventListener('click', event => {
+  const link = event.target.closest('.lesson figure a[href]');
+  const thumb = link?.querySelector('img');
+  if (!thumb || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  enlarged.src = thumb.dataset.still || thumb.src;
+  enlarged.alt = thumb.alt;
+  imageView.querySelector('.image-tools span').textContent = thumb.alt;
+  pane.classList.remove('original');
+  scaleButton.textContent = 'Cỡ gốc';
+  imageView.showModal();
+});
