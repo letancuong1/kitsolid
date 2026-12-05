@@ -1,3 +1,5 @@
 # KitSolid
 
-KitSolid Desktop for Windows. Installers and updates are available under Releases.
+Bộ công cụ cho SOLIDWORKS trên Windows. Lập bản vẽ từ cụm lắp, kiểm tra hồ sơ và xếp phôi tấm.
+
+[Tải bộ cài cho Windows (.zip)](https://github.com/letancuong1/kitsolid/releases/latest/download/KitSolid_V7_Setup.zip) · [Hướng dẫn tiếng Việt](https://letancuong1.github.io/kitsolid/huong-dan.html) · [Các bản phát hành](https://github.com/letancuong1/kitsolid/releases)
