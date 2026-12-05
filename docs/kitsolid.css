@@ -143,3 +143,14 @@ dialog{width:min(1500px,96vw);height:min(990px,94dvh);max-width:none;max-height:
  @keyframes product-enter {from {opacity:0;transform:translateY(8px)} to {opacity:1;transform:translateY(0)}}
 }
 .product-preview {overflow:hidden;background:var(--plate);padding:8px}.product-preview img {display:block;width:100%;height:100%;object-fit:contain}
+.product-home .lead,.product-home .teaser-text {color:var(--text)}
+.guide-preview {display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.guide-sample {display:block;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+.guide-sample img {width:100%;height:auto;display:block}
+@media(max-width:750px) {
+ .guide-preview {grid-template-columns:1fr;gap:24px}
+ .product-home .brand,.product-home .navdl,.product-home .navrow nav a,.product-home .compare-toggle,.product-home .views button,.product-home .viewbtn,.product-home summary,.product-home footer a {min-height:44px;align-content:center}
+ .product-home .views button {min-width:44px}
+ .product-home .exhibit-foot {flex-wrap:wrap}
+ .product-home footer .wrap {align-items:flex-start;flex-direction:column}
+}
