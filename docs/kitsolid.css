@@ -154,3 +154,7 @@ dialog{width:min(1500px,96vw);height:min(990px,94dvh);max-width:none;max-height:
  .product-home .exhibit-foot {flex-wrap:wrap}
  .product-home footer .wrap {align-items:flex-start;flex-direction:column}
 }
+.product-home :focus-visible {outline:3px solid var(--accent-text);outline-offset:4px}
+.product-home .release-story :focus-visible {outline-color:var(--accent)}
+.product-home .navdl {background:var(--accent);color:var(--accent-ink);border-color:var(--accent-text)}
+.product-home .navdl,.product-home .actions .button,.product-home .viewbtn {min-height:46px}
