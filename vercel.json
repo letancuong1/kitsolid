@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "https://letancuong1.github.io/kitsolid/index.html"
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://letancuong1.github.io/kitsolid/:path*"
+    }
+  ]
+}
