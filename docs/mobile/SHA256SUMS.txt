@@ -1,0 +1,2 @@
+c279a7ddcdb27b2edc39f546ac8773bfdf5238469a141246b6bfa603afb417ad  KitSolid-Mobile-0.8.apk
+3dcebf3a7d4a01441c5a9178c1e31909b5a9b12af7730c99406bd5c5b85cbbfa  KitSolid-Mobile-PC-0.8.zip
