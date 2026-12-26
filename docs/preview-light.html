@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi" data-type="software">
+<head>
+<meta charset="utf-8"><meta name="site-kind" content="software"><meta name="page-type" content="software"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>KitSolid V9 | Bộ công cụ và hướng dẫn cho SOLIDWORKS</title>
+<meta name="description" content="Làm quen với KitSolid V9, trải nghiệm cụm lắp Ariadne trong trình xem 3D và thực hành từ cài đặt đến kiểm tra hồ sơ SOLIDWORKS.">
+<link rel="icon" type="image/png" href="media/kitsolid.png"><link rel="stylesheet" href="mono.css"><script defer src="kitsolid.js"></script>
+<script defer src="motion.js"></script></head>
+<body id="top" class="product-home">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mark" viewBox="0 0 36 36"><path fill="currentColor" stroke="none" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10m-5-17 9 5"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></symbol>
+<symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-26 12 12)"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+</svg>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="mast"><div class="wrap navrow"><a class="brand" href="#top" aria-label="KitSolid, trang chủ"><span class="brandmark"><svg aria-hidden="true"><use href="#mark"/></svg></span><b>KitSolid</b></a><nav aria-label="Điều hướng chính"><a href="#tinh-nang">Công cụ</a><a href="huong-dan.html">Hướng dẫn</a><a href="#mo-hinh">Mô hình 3D</a></nav><a class="button primary navdl" href="#tai-ve"><svg aria-hidden="true"><use href="#down"/></svg>Tải phần mềm</a></div></header>
+<main id="main">
+
+<section class="hero" data-enter><div class="wrap split hero-grid">
+<div class="hero-copy">
+<p class="eyebrow"><i></i>KITSOLID V9 &nbsp;/&nbsp; SOLIDWORKS</p>
+<h1>Từ cụm lắp<br><em>đến bản vẽ.</em></h1>
+<p class="lead">Tạo bản vẽ nhiều tờ, kiểm tra hồ sơ và xếp phôi từ cùng một cụm lắp SOLIDWORKS.</p>
+<div id="tai-ve" class="actions"><a class="button primary" href="https://kitsyapp.com/download/KitSolid_V9_Setup.zip"><svg aria-hidden="true"><use href="#down"/></svg>Tải Desktop</a><a class="button ghost" href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip"><svg aria-hidden="true"><use href="#cube"/></svg>Tải Add-in</a></div>
+<p class="compat"><span><svg aria-hidden="true"><use href="#win"/></svg>Windows 10 / 11 · 64 bit</span><span><svg aria-hidden="true"><use href="#cube"/></svg>SOLIDWORKS 2020+</span></p>
+</div>
+<div class="exhibit" id="mo-hinh" aria-label="Mô hình mẫu Ariadne">
+<div class="exhibit-head"><span class="exhibit-title"><i class="dots" aria-hidden="true"></i><svg aria-hidden="true"><use href="#cube"/></svg>ARIADNE <b>/ V3.2 V4</b></span><div class="views" role="group" aria-label="Góc chiếu"><button type="button" data-view="iso" aria-pressed="true">ISO</button><button type="button" data-view="front" aria-pressed="false">Trước</button><button type="button" data-view="right" aria-pressed="false">Phải</button></div></div>
+<div class="stage"><div class="model-shadow"></div><img class="model" id="model-img" src="ariadne/perspective.webp" alt="Máy cắt ép Ariadne nhìn từ góc trục đo" fetchpriority="high"><div class="comparison" hidden><img id="line-model" src="media/compare-iso.webp" alt=""><span class="splitline"></span></div><label class="compare-range" id="compare-range" hidden><span>Kéo để so</span><input type="range" min="0" max="100" value="50" aria-label="Tỉ lệ vùng hiển thị đường nét"><output>50%</output></label><div class="axis" aria-hidden="true"><b>Z</b><b>Y</b><b>X</b></div></div>
+<div class="exhibit-foot"><button class="tool compare-toggle" type="button" aria-pressed="false" aria-controls="compare-range"><svg aria-hidden="true"><use href="#stack"/></svg>So đường nét</button><a class="tool viewbtn" href="ariadne/Press_cutter_Ariadnev3_2V4__.html" id="open-view"><svg aria-hidden="true"><use href="#orbit"/></svg>Mở trình xem 3D</a></div>
+</div>
+</div></section>
+
+<section class="band inverse release" aria-labelledby="release-heading"><div class="wrap split">
+<div><h2 id="release-heading">Làm việc ngay trong SOLIDWORKS.</h2></div>
+<div><p>Bộ cài Desktop đã kèm Add-in. Nếu chỉ cần các lệnh trên thanh công cụ SOLIDWORKS, bạn có thể tải riêng Add-in.</p>
+<dl class="versions"><div><dt>Desktop</dt><dd>9.0.25</dd></div><div><dt>Add-in</dt><dd>9.0.48</dd></div></dl>
+<a class="textlink" href="https://github.com/letancuong1/kitsolid/releases/tag/v9-desktop-9.0.25-addin-9.0.48">Xem bản phát hành ↗</a></div>
+</div></section>
+
+<section class="band surface" id="tinh-nang"><div class="wrap">
+<div class="sec-head"><p class="eyebrow"><i></i>CÔNG CỤ SOLIDWORKS</p><h2>Quy trình trong xưởng</h2></div>
+<div class="bento">
+<a class="card card-wide" href="huong-dan.html#ban-ve"><div class="card-copy"><div class="card-head"><span class="card-no">01</span><span class="card-go" aria-hidden="true"><svg><use href="#arrow"/></svg></span></div><div class="card-text"><h3>Bản vẽ từ cụm lắp</h3><p>Chọn chi tiết, bố trí hình chiếu và xuất bản vẽ nhiều tờ.</p></div></div><div class="art" aria-hidden="true"><img src="media/front-lines.webp" alt=""><img src="media/right-lines.webp" alt=""></div></a>
+<a class="card card-tall" href="huong-dan.html#kiem-tra"><div class="card-copy"><div class="card-head"><span class="card-no">02</span><span class="card-go" aria-hidden="true"><svg><use href="#arrow"/></svg></span></div><div class="card-text"><h3>Kiểm tra hồ sơ</h3><p>Tìm bản vẽ còn thiếu, lỗi tên file và thuộc tính cần bổ sung.</p></div></div><div class="art art-ui" aria-hidden="true"><img src="quet/quick.webp" alt="" loading="lazy"></div></a>
+<a class="card card-tall" href="huong-dan.html#xep-phoi"><div class="card-copy"><div class="card-head"><span class="card-no">03</span><span class="card-go" aria-hidden="true"><svg><use href="#arrow"/></svg></span></div><div class="card-text"><h3>Nesting tấm</h3><p>Bố trí chi tiết theo khổ tấm, khoảng cách và chiều xoay.</p></div></div><div class="art art-ui" aria-hidden="true"><img src="media/nesting.webp" alt="" loading="lazy"></div></a>
+<a class="card card-wide" href="huong-dan.html#xuat-3d"><div class="card-copy"><div class="card-head"><span class="card-no">04</span><span class="card-go" aria-hidden="true"><svg><use href="#arrow"/></svg></span></div><div class="card-text"><h3>Xuất mô hình 3D</h3><p>Gửi cụm lắp tương tác cho khách hàng bằng một tệp HTML.</p></div></div><div class="art" aria-hidden="true"><img class="line-iso" src="media/iso-lines.webp" alt=""></div></a>
+</div></div></section>
+
+<section class="band guide" id="huong-dan"><div class="wrap split">
+<div class="guide-copy"><p class="eyebrow"><i></i>TÀI LIỆU THỰC HÀNH</p><h2>Hướng dẫn sử dụng KitSolid</h2><p class="teaser-text">Chọn bài theo công việc, từ cài đặt lần đầu đến xuất hồ sơ cho xưởng. Mỗi bài có các bước thao tác và kết quả để đối chiếu.</p><div class="actions"><a class="button primary" href="huong-dan.html">Mở mục lục hướng dẫn</a><a class="button ghost" href="huong-dan.html#kiem-tra">Xem video kiểm tra file</a></div></div>
+<a class="guide-sample" href="huong-dan.html#ban-ve"><img loading="lazy" src="ban-ve/hinh-chieu.webp" alt="Xem hướng dẫn bố trí hình chiếu trên bản vẽ"></a>
+</div></section>
+
+<section class="band surface faq" id="faq"><div class="wrap split">
+<div class="faq-copy"><h2>Thông tin cài đặt</h2><a class="button primary" href="#tai-ve"><svg aria-hidden="true"><use href="#down"/></svg>Tải phần mềm</a></div>
+<div class="faq-list"><details><summary>Chọn bộ cài nào?</summary><p><a href="/download/KitSolid_V9_Setup.zip">Desktop 9.0.25</a> gồm ứng dụng Windows và bộ cài Add-in. <a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a> dùng trực tiếp trong SOLIDWORKS. Giải nén rồi chạy tệp cài đặt khi SOLIDWORKS đã đóng.</p></details><details id="cau-hinh"><summary>Cấu hình máy cần có</summary><p>Windows 10 hoặc 11 (64-bit), SOLIDWORKS 2020 trở lên, RAM 8 GB và khoảng 3 GB trống. Với cụm lắp lớn, nên dùng RAM 16 GB.</p></details>
+<details><summary>Kiểm tra tệp tải về</summary><p>Giải nén <code>KitSolid_V9_Setup.zip</code> rồi mở <code>KitSolid_V9_Setup.exe</code>. Để kiểm tra tệp tải về, dùng lệnh PowerShell <code>Get-FileHash .\KitSolid_V9_Setup.zip</code> và đối chiếu với SHA-256 trong <a href="https://github.com/letancuong1/kitsolid/releases/tag/v9-desktop-9.0.25-addin-9.0.48">bản phát hành</a>.</p></details>
+<details><summary>Bản quyền và sử dụng ngoại tuyến</summary><p>Mỗi mã kích hoạt gắn với một máy. Sau khi kích hoạt, bạn có thể dùng KitSolid ngoại tuyến. Khi đổi máy, liên hệ nhà cung cấp để được cấp lại mã.</p><a href="EULA.txt">Điều khoản sử dụng</a></details></div>
+</div></section>
+
+</main>
+<footer class="inverse"><div class="wrap"><div class="foot-row"><a class="brand" href="#top"><span class="brandmark"><svg aria-hidden="true"><use href="#mark"/></svg></span><b>KitSolid</b></a><span>KitSolid Desktop V9</span><a href="mailto:hotro@kitsolid.vn">Liên hệ hỗ trợ</a></div><p class="foot-note">KitSolid ghi IP và vị trí gần đúng khi bạn xem trang hoặc bấm tải để thống kê và phát hiện hoạt động bất thường.</p></div></footer>
+<dialog id="viewer" aria-label="Trình xem Ariadne 3D"><div class="dialog-bar"><strong>Ariadne <small> / Trình xem 3D</small></strong><div><a href="ariadne/Press_cutter_Ariadnev3_2V4__.html" target="_blank" rel="noopener">Mở tab riêng</a><button id="close-view" autofocus>Đóng <span aria-hidden="true">×</span></button></div></div><div id="frame-host"></div></dialog>
+<script defer src="traffic.js"></script></body></html>
