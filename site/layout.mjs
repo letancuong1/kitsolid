@@ -11,6 +11,8 @@ export const V = { desktop: '9.0.25', addin: '9.0.48', mobile: '0.8' };
 export const RELEASE = `https://github.com/letancuong1/kitsolid/releases/download/v9-desktop-${V.desktop}-addin-${V.addin}`;
 export const DL = { desktop: '/download/KitSolid_V9_Setup.zip', addin: '/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip', sha: `${RELEASE}/SHA256.txt` };
 
+export const ZALO = { url: 'https://zalo.me/0835312913', text: '0835 312 913' };
+
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const strip = (s) => String(s).replace(/\[\[|\]\]/g, '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 export const rich = (s) => s.replace(/\[\[(.+?)\]\]/g, '<b class="ui">$1</b>');
@@ -37,6 +39,7 @@ export function img(url, alt, extra = '') {
 
 export const arrow = '<svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg>';
 export const down = '<svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3.500v9.500M5.500 9 10 13.500 14.500 9M4 16.500h12"/></svg>';
+export const chat = '<svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4.500h14v9.500H9l-3.500 3v-3H3z"/><path d="M6.500 8h7M6.500 10.750h4.500"/></svg>';
 export const logo = '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg>';
 
 const nav = [
@@ -47,7 +50,7 @@ const nav = [
   ['/#faq', 'Hỏi đáp', 'faq'],
 ];
 
-export const org = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'KitSolid', url: `${SITE}/`, logo: `${SITE}/assets/img/icon-512.png`, email: 'hotro@kitsolid.vn' };
+export const org = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'KitSolid', url: `${SITE}/`, logo: `${SITE}/assets/img/icon-512.png`, email: 'hotro@kitsolid.vn', contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', telephone: '+84835312913', email: 'hotro@kitsolid.vn', url: ZALO.url, areaServed: 'VN', availableLanguage: 'vi' } };
 
 export function page({ url, title, desc, body, css = [], js = [], ld = [], og = '/assets/img/og.png', key = '', type = 'website', head = '', noindex = false, cls = '' }) {
   const full = /KitSolid/.test(title) ? title : `${title} | KitSolid`;
@@ -98,11 +101,12 @@ ${body}
 <div class="tb-brand"><a class="brand" href="/">${logo}<span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
 <nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop ${V.desktop}</a><a href="${DL.addin}">Add-in ${V.addin}</a><a href="/mobile/">Mobile ${V.mobile}, bản thử nghiệm</a></nav>
 <nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
-<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+<div><h2>Hỗ trợ</h2><a href="${ZALO.url}" target="_blank" rel="noopener">Zalo ${ZALO.text}</a><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
 </div>
 <p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
 </footer>
-<script src="${asset('/assets/js/site.js')}" defer></script>
+${key === 'lab' ? '' : `<a class="zalo" href="${ZALO.url}" target="_blank" rel="noopener">${chat}<span>Nhắn Zalo</span> <b>${ZALO.text}</b></a>
+`}<script src="${asset('/assets/js/site.js')}" defer></script>
 ${js.map((j) => `<script type="module" src="${asset(`/assets/js/${j}.js`)}"></script>`).join('\n')}
 <script src="${asset('/traffic.js')}" defer></script>
 </body>

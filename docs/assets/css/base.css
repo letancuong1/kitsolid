@@ -107,3 +107,14 @@ kbd{border:1px solid var(--line);border-bottom-width:2px}
 }
 @media(max-width:480px){body{font-size:16.5px}.titleblock>*{padding:18px 16px 20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Nút nhắn Zalo, có ở mọi trang trừ trang thực hành */
+.zalo{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:15;display:inline-flex;align-items:center;gap:.55em;min-height:48px;padding:0 18px;border-radius:var(--r);background:var(--ink);color:#fff;font-weight:600;text-decoration:none;box-shadow:0 4px 18px rgb(21 28 18/.22)}
+.zalo{transition:opacity .2s,visibility .2s}
+.zalo.off{opacity:0;visibility:hidden}
+.zalo:hover{background:var(--leaf);color:#fff}
+.zalo .ico{width:22px;height:22px}
+.zalo b{font-weight:500;color:var(--lime);white-space:nowrap}
+body:has(>.zalo) .foot{padding-bottom:92px}
+@media(max-width:700px){.zalo{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));padding:0 16px}.zalo b{display:none}}
+@media print{.zalo{display:none}}

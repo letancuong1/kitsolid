@@ -44,7 +44,7 @@ export const guides = [
     done: 'Khung Trạng thái bản quyền ghi đúng gói, ngày hết hạn và các công cụ bạn được dùng.',
     trouble: [
       { q: 'Mã bị từ chối', a: 'Dán lại đủ chuỗi, không có dấu cách ở đầu và cuối. Sau đó so mã máy trên màn hình với mã bạn đã gửi. Mã cấp cho máy khác sẽ không dùng được.' },
-      { q: 'Đổi máy hoặc cài lại Windows', a: 'Mã máy có thể thay đổi. Gửi mã máy mới cho <a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a> để được hỗ trợ.' },
+      { q: 'Đổi máy hoặc cài lại Windows', a: 'Mã máy có thể thay đổi. Nhắn mã máy mới qua <a href="https://zalo.me/0835312913" target="_blank" rel="noopener">Zalo 0835 312 913</a> hoặc gửi về <a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a> để được hỗ trợ.' },
     ],
     lesson: 'kich-hoat',
   },

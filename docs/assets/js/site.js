@@ -40,3 +40,15 @@
     window.ksZoom([{ src: a.href, title: a.querySelector('img')?.alt || '' }]);
   });
 })();
+
+// Trên máy tính, ẩn nút Zalo khi khung đầu trang chủ còn chiếm màn hình để không che khung tên.
+{
+  const z = document.querySelector('.zalo'), hero = document.querySelector('.hero');
+  if (z && hero) {
+    const wide = matchMedia('(min-width:701px)');
+    let on = false;
+    const set = () => z.classList.toggle('off', on && wide.matches);
+    new IntersectionObserver(([e]) => { on = e.intersectionRatio > .6; set(); }, { threshold: [0, .6, 1] }).observe(hero);
+    wide.addEventListener('change', set);
+  }
+}

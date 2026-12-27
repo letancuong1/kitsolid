@@ -1,4 +1,4 @@
-import { page, img, arrow, down, DL, V, SITE, faqLd, asset } from '../layout.mjs';
+import { page, img, arrow, down, DL, V, SITE, ZALO, faqLd, asset } from '../layout.mjs';
 import { guides } from '../content/guides.mjs';
 
 const link = (id) => `/huong-dan/${guides.find((g) => g.id === id).slug}`;
@@ -34,7 +34,7 @@ const faq = [
   { q: 'Desktop và Add-in khác nhau thế nào?', a: 'Desktop là ứng dụng riêng, dùng cho bản vẽ, kiểm tra hồ sơ, xếp phôi và xuất 3D. Add-in thêm tab KITSOLID vào SOLIDWORKS để lắp bu lông, phân rã và tìm file thiếu ngay trên mô hình đang mở. Bộ cài Desktop đã kèm Add-in.' },
   { q: 'Tôi có cần cài SOLIDWORKS không?', a: 'Có. KitSolid dùng SOLIDWORKS trên máy bạn để đọc và ghi tệp, từ bản 2020 trở lên. Riêng quét nhanh thư mục và xem tệp HTML 3D thì không cần SOLIDWORKS.' },
   { q: 'Có bản dùng thử không?', a: `Có. Lần đầu mở KitSolid V9, bạn có thể kích hoạt 30 ngày dùng thử trên máy. Xem bài <a href="${link('kich-hoat')}">Dùng thử và kích hoạt giấy phép</a>.` },
-  { q: 'Mã giấy phép dùng được cho mấy máy?', a: 'Mỗi mã KS2 gắn với một máy và xác minh được khi không có mạng. Nếu đổi máy, gửi mã máy mới cho hotro@kitsolid.vn.' },
+  { q: 'Mã giấy phép dùng được cho mấy máy?', a: `Mỗi mã KS2 gắn với một máy và xác minh được khi không có mạng. Nếu đổi máy, nhắn mã máy mới qua <a href="${ZALO.url}" target="_blank" rel="noopener">Zalo ${ZALO.text}</a> hoặc gửi về hotro@kitsolid.vn.` },
   { q: 'KitSolid có gửi tệp CAD của tôi lên mạng không?', a: 'Bản vẽ, xếp phôi, kiểm tra và xuất 3D chạy trên máy của bạn. Với Trợ lý AI và Chat AI, nội dung bạn gửi trong khung chat, gồm ảnh và số đo, sẽ đến dịch vụ AI mà bạn đăng nhập.' },
   { q: 'Bản vẽ tạo ra có dùng ngay được không?', a: 'KitSolid tạo hình chiếu, kích thước và bảng kê, đồng thời đánh dấu tờ cần xem lại. Dung sai, độ nhám và yêu cầu lắp ghép vẫn cần kỹ sư bổ sung trước khi phát hành.' },
 ];
@@ -159,6 +159,7 @@ const get = `
 <p>Bộ cài Desktop đã kèm Add-in. Lần đầu mở, bạn kích hoạt được 30 ngày dùng thử.</p>
 <p class="cta"><a class="btn" href="${DL.desktop}">Tải Desktop ${V.desktop} ${down}</a><a class="btn ghost" href="${DL.addin}">Chỉ tải Add-in ${V.addin}</a></p>
 <p class="note"><a href="${DL.sha}" rel="noopener">Mã SHA-256 để đối chiếu</a>, <a href="/EULA.txt">điều khoản sử dụng</a>, <a href="${link('cai-dat')}">cách cài đặt</a></p>
+<p class="note">Muốn thử trên cụm lắp của bạn? Nhắn <a href="${ZALO.url}" target="_blank" rel="noopener">Zalo ${ZALO.text}</a>.</p>
 </div>
 <table class="spec">
 <caption>Yêu cầu máy</caption>
