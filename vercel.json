@@ -32,6 +32,57 @@
           "value": "attachment; filename=\"KitSolid-Mobile-0.8.apk\""
         }
       ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(Ariadne|ariadne/.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ],
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/tong-quan",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tong-quan.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/preview-light",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/preview-light.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/kiem-tra-file",
+      "destination": "/huong-dan/kiem-tra-file-solidworks",
+      "permanent": true
+    },
+    {
+      "source": "/kiem-tra-file.html",
+      "destination": "/huong-dan/kiem-tra-file-solidworks",
+      "permanent": true
     }
   ]
 }

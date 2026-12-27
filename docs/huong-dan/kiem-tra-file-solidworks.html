@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm tra file SOLIDWORKS trước khi phát hành | KitSolid</title>
+<meta name="description" content="Quét cả thư mục SOLIDWORKS để tìm bản vẽ thiếu, tên tệp trùng, PDF và DWG đã cũ, thuộc tính bỏ trống. Lọc lỗi theo mức và xuất báo cáo.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Kiểm tra file SOLIDWORKS trước khi phát hành | KitSolid">
+<meta property="og:description" content="Quét cả thư mục SOLIDWORKS để tìm bản vẽ thiếu, tên tệp trùng, PDF và DWG đã cũ, thuộc tính bỏ trống. Lọc lỗi theo mức và xuất báo cáo.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Kiểm tra file","item":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks"}]},{"@type":"TechArticle","headline":"Kiểm tra file trước khi phát hành","description":"Quét cả thư mục SOLIDWORKS để tìm bản vẽ thiếu, tên tệp trùng, PDF và DWG đã cũ, thuộc tính bỏ trống. Lọc lỗi theo mức và xuất báo cáo.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks","mainEntityOfPage":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Công cụ Desktop"},{"@type":"VideoObject","name":"Kiểm tra hồ sơ cụm BBQ, có thuyết minh","description":"Quét cả thư mục SOLIDWORKS để tìm bản vẽ thiếu, tên tệp trùng, PDF và DWG đã cũ, thuộc tính bỏ trống. Lọc lỗi theo mức và xuất báo cáo.","thumbnailUrl":"https://kitsyapp.com/quet/quick.webp","contentUrl":"https://kitsyapp.com/quet/kiem-tra-file-thuyet-minh.mp4","uploadDate":"2026-12-10T00:00:00+07:00","duration":"PT1M52S","inLanguage":"vi","hasPart":[{"@type":"Clip","name":"Chọn nguồn CAD","startOffset":11,"endOffset":20,"url":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks#video"},{"@type":"Clip","name":"Chọn bộ Phát hành","startOffset":20,"endOffset":57,"url":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks#video"},{"@type":"Clip","name":"Thuộc tính bắt buộc","startOffset":57,"endOffset":85,"url":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks#video"},{"@type":"Clip","name":"Lọc và đọc lỗi","startOffset":85,"endOffset":95,"url":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks#video"},{"@type":"Clip","name":"Xuất báo cáo","startOffset":95,"endOffset":112,"url":"https://kitsyapp.com/huong-dan/kiem-tra-file-solidworks#video"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks" aria-current="page">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Kiểm tra file trước khi phát hành</h1>
+<p class="lead">Quét nhanh đọc cả thư mục mà không cần mở SOLIDWORKS. Bạn thấy ngay bản vẽ còn thiếu, tệp xuất đã cũ và thuộc tính bỏ trống trước khi gửi hồ sơ ra xưởng.</p>
+<p class="g-meta"><span class="path"><span>Trang chủ</span><span>chọn thư mục</span><span>Kiểm tra</span></span><a class="more" href="/thuc-hanh?bai=kiem-tra">Bấm thử bài này trên web <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg></a></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>Thư mục dự án có .SLDASM, .SLDPRT, .SLDDRW</li><li>Quy ước đặt tên và thuộc tính bắt buộc của xưởng</li></ul></section>
+<section class="g-video" id="video"><h2>Xem video <small>1:52</small></h2>
+<video controls preload="none" playsinline poster="/quet/quick.webp" width="1240" height="640" aria-label="Kiểm tra hồ sơ cụm BBQ, có thuyết minh"><source src="/quet/kiem-tra-file-thuyet-minh.mp4" type="video/mp4"></video>
+<p class="marks"><button type="button" data-seek="11"><b>0:11</b> Chọn nguồn CAD</button><button type="button" data-seek="20"><b>0:20</b> Chọn bộ Phát hành</button><button type="button" data-seek="57"><b>0:57</b> Thuộc tính bắt buộc</button><button type="button" data-seek="85"><b>1:25</b> Lọc và đọc lỗi</button><button type="button" data-seek="95"><b>1:35</b> Xuất báo cáo</button></p>
+<p class="note">Video quay trên giao diện sáng của bản trước. Các bước giống bản V9.</p></section>
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Chọn thư mục và quét nhanh</h3><p>Chọn thư mục dự án ở <b class="ui">Trang chủ</b>, mở <b class="ui">Kiểm tra</b> rồi bấm <b class="ui">Quét nhanh</b>.</p><figure class="shot"><a href="/assets/ui/kiemtra.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/kiemtra.webp" alt="Chọn thư mục và quét nhanh: vùng cần thao tác trên màn hình KitSolid V9" width="1500" height="880" loading="lazy" decoding="async" style="width:197.368%;left:-97.368%;top:0%"><i class="redline" style="left:77.368%;top:33.714%;width:16.842%;height:15.143%"></i></a></figure></li>
+<li id="buoc-2"><h3>Chọn bộ kiểm tra</h3><p>Bấm ô <b class="ui">Bộ kiểm tra</b> ở góc phải và chọn <b class="ui">Phát hành</b>. Bật <b class="ui">Gồm thư mục con</b> khi hồ sơ nằm ở nhiều cấp.</p><figure class="shot"><a href="/assets/ui/checkStart.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/checkStart.webp" alt="Chọn bộ kiểm tra: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:0%"><i class="redline" style="left:55.921%;top:11.143%;width:42.632%;height:12%"></i></a></figure></li>
+<li id="buoc-3"><h3>Bắt đầu quét</h3><p>Bấm <b class="ui">Bắt đầu quét</b>. Quét nhanh chỉ đọc, không sửa tệp nào.</p><figure class="shot"><a href="/assets/ui/checkStart.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/checkStart.webp" alt="Bắt đầu quét: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:0%;top:-111.429%"><i class="redline" style="left:1.447%;top:84.286%;width:17.368%;height:13.143%"></i></a></figure></li>
+<li id="buoc-4"><h3>Xử lý từ lỗi nặng đến nhẹ</h3><p>Kết quả chia theo cấp: lỗi, cảnh báo, thông tin. Bấm vào một dòng để xem tệp liên quan và mục <b class="ui">Gợi ý sửa</b> ở bên phải.</p><figure class="shot"><a href="/assets/ui/checked.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/checked.webp" alt="Xử lý từ lỗi nặng đến nhẹ: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-33.947%;top:0%"><i class="redline" style="left:5.658%;top:34%;width:88.684%;height:24%"></i></a></figure></li>
+<li id="buoc-5"><h3>Quét lại và xuất báo cáo</h3><p>Sửa ở tệp gốc, bấm <b class="ui">Quét lại</b> để xác nhận rồi chọn <b class="ui">Xuất báo cáo…</b> để lưu và gửi cho người phụ trách.</p><figure class="shot"><a href="/assets/ui/checked.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/checked.webp" alt="Quét lại và xuất báo cáo: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:0%;top:-111.429%"><i class="redline" style="left:1.447%;top:84.286%;width:38.816%;height:13.143%"></i></a></figure></li>
+</ol></section>
+
+
+
+<section class="done"><h2>Kết quả đúng</h2><p>Bạn biết chính xác tệp nào cần sửa và có báo cáo của lượt quét cuối.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Quét nhanh khác quét sâu thế nào?</h3><p>Quét nhanh đọc tên tệp, ngày sửa và tệp đi kèm. Quét sâu mở SOLIDWORKS chạy nền để đọc hình học và thuộc tính bên trong mô hình, nên mất nhiều thời gian hơn.</p><h3>Chỉ thấy lỗi tên tệp</h3><p>Đó là kết quả của quét nhanh. Chạy thêm <b class="ui">Quét sâu</b> để tìm thuộc tính bỏ trống.</p><h3>Nhiều part cùng thiếu một thuộc tính</h3><p>Mở <a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a> để điền một lần cho cả nhóm.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/xuat-ban-ve-tu-cum-lap" rel="prev"><small>Bài trước</small>Bản vẽ từ lắp</a><a href="/huong-dan/sua-thuoc-tinh-hang-loat" rel="next"><small>Bài sau</small>Sửa thuộc tính</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Chọn thư mục và quét nhanh</a></li><li><a href="#buoc-2">Chọn bộ kiểm tra</a></li><li><a href="#buoc-3">Bắt đầu quét</a></li><li><a href="#buoc-4">Xử lý từ lỗi nặng đến nhẹ</a></li><li><a href="#buoc-5">Quét lại và xuất báo cáo</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>

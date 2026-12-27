@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nesting ống: tối ưu cắt thanh thép từ SOLIDWORKS | KitSolid</title>
+<meta name="description" content="Đọc cut list từ khung hàn SOLIDWORKS, kiểm tra mối nối, xếp thanh lên cây phôi 6 m, xem đường cắt 3D và xuất phiếu cắt, khai triển 1:1, tem QR.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/nesting-ong">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Nesting ống: tối ưu cắt thanh thép từ SOLIDWORKS | KitSolid">
+<meta property="og:description" content="Đọc cut list từ khung hàn SOLIDWORKS, kiểm tra mối nối, xếp thanh lên cây phôi 6 m, xem đường cắt 3D và xuất phiếu cắt, khai triển 1:1, tem QR.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/nesting-ong">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Nesting ống","item":"https://kitsyapp.com/huong-dan/nesting-ong"}]},{"@type":"TechArticle","headline":"Xếp ống và lập phiếu cắt bằng Smart Frame","description":"Đọc cut list từ khung hàn SOLIDWORKS, kiểm tra mối nối, xếp thanh lên cây phôi 6 m, xem đường cắt 3D và xuất phiếu cắt, khai triển 1:1, tem QR.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/nesting-ong","mainEntityOfPage":"https://kitsyapp.com/huong-dan/nesting-ong","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Công cụ Desktop"}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong" aria-current="page">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Xếp ống và lập phiếu cắt bằng Smart Frame</h1>
+<p class="lead">Smart Frame đi từ khung hàn đến phiếu cắt qua sáu bước: Quét, Mối nối, Xếp thanh, Phôi 3D, Mô phỏng và Xuất xưởng.</p>
+<p class="g-meta"><span class="path"><span>Trang chủ</span><span>chọn cụm lắp hoặc part weldment</span><span>Xếp ống</span></span><a class="more" href="/thuc-hanh?bai=xep-ong">Bấm thử bài này trên web <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg></a></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>Part kết cấu hàn có cut list đã cập nhật</li><li>Chiều dài cây phôi, bề rộng mạch cắt và vùng kẹp của máy</li></ul></section>
+
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Quét khung</h3><p>Mở <b class="ui">Xếp ống</b>. Bảng <b class="ui">Cut list</b> ghi từng mã thanh, tiết diện, chiều dài và góc cắt hai đầu. Xử lý hết mục <b class="ui">Cần xử lý</b> trước khi đi tiếp.</p><figure class="shot"><a href="/assets/ui/scan.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/scan.webp" alt="Quét khung: vùng cần thao tác trên màn hình KitSolid V9" width="1280" height="679" loading="lazy" decoding="async" style="width:168.421%;left:-68.421%;top:-43.429%"><i class="redline" style="left:44.342%;top:21.429%;width:55.263%;height:57.143%"></i></a></figure></li>
+<li id="buoc-2"><h3>Kiểm tra mối nối</h3><p>Mở <b class="ui">Mối nối</b> và bấm từng dòng để nhìn cận cảnh. Xác nhận đúng kiểu vát 45°, cắt phẳng hay đối đầu.</p><figure class="shot"><a href="/assets/ui/joints.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/joints.webp" alt="Kiểm tra mối nối: vùng cần thao tác trên màn hình KitSolid V9" width="1280" height="679" loading="lazy" decoding="async" style="width:168.421%;left:-68.421%;top:-47.143%"><i class="redline" style="left:43.553%;top:14.857%;width:56.316%;height:70%"></i></a></figure></li>
+<li id="buoc-3"><h3>Xếp thanh lên cây phôi</h3><p>Ở <b class="ui">Xếp thanh</b>, nhập chiều dài phôi, <b class="ui">Mạch cắt (kerf)</b>, <b class="ui">Cắt bỏ đầu thanh</b> và <b class="ui">Vùng kẹp đuôi</b>. Chọn từng nhóm tiết diện để xem cách chia.</p><figure class="shot"><a href="/assets/ui/layout.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/layout.webp" alt="Xếp thanh lên cây phôi: vùng cần thao tác trên màn hình KitSolid V9" width="1280" height="679" loading="lazy" decoding="async" style="width:168.421%;left:-24.605%;top:-13.143%"><i class="redline" style="left:22.895%;top:43.714%;width:54.211%;height:12.571%"></i></a></figure></li>
+<li id="buoc-4"><h3>Xem đường cắt trên phôi</h3><p><b class="ui">Phôi 3D</b> hiển thị vị trí từng mối cắt trên cây thật. Bấm mũi tên ở khung phóng to để đi qua từng mối.</p><figure class="shot"><a href="/assets/ui/stock.webp" data-zoom-img style="aspect-ratio:772/360"><img src="/assets/ui/stock.webp" alt="Xem đường cắt trên phôi: vùng cần thao tác trên màn hình KitSolid V9" width="1280" height="679" loading="lazy" decoding="async" style="width:165.803%;left:-37.824%;top:-37.5%"><i class="redline" style="left:3.238%;top:6.944%;width:93.523%;height:86.111%"></i></a></figure></li>
+<li id="buoc-5"><h3>Xuất gói cho xưởng</h3><p>Ở <b class="ui">Xuất xưởng</b>, chọn thứ cần giao: tệp 3D từng thanh, khai triển 1:1 dạng DXF, phiếu cắt, tem QR. Bấm <b class="ui">Kiểm tra gói xuất</b> rồi <b class="ui">Tạo gói xuất xưởng</b>.</p><figure class="shot"><a href="/assets/ui/export.webp" data-zoom-img style="aspect-ratio:760/532"><img src="/assets/ui/export.webp" alt="Xuất gói cho xưởng: vùng cần thao tác trên màn hình KitSolid V9" width="1280" height="679" loading="lazy" decoding="async" style="width:168.421%;left:0%;top:-24.06%"><i class="redline" style="left:13.289%;top:4.699%;width:30.789%;height:90.602%"></i></a></figure></li>
+</ol></section>
+
+
+
+<section class="done"><h2>Kết quả đúng</h2><p>Phiếu cắt ghi rõ từng cây phôi, thứ tự thanh và phần dư. Tổng số thanh trùng với cut list ban đầu.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Cut list trống hoặc thiếu thanh</h3><p>Mở part hàn trong SOLIDWORKS, bấm chuột phải vào Cut list và chọn Update, lưu lại rồi quét lại. Kiểm tra đúng cấu hình đang dùng.</p><h3>In khai triển để quấn quanh ống</h3><p>In ở tỉ lệ 100%, không chọn Fit to page. Đo thước kiểm 100 mm trên bản in trước khi cắt.</p><h3>Mô phỏng có thay cho chương trình máy không?</h3><p>Không. Mô phỏng giúp nhìn trình tự cắt. Thứ tự cắt cuối cùng cần xác nhận trên phần mềm của máy.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/nesting-tam" rel="prev"><small>Bài trước</small>Nesting tấm</a><a href="/huong-dan/to-mau-cum-lap" rel="next"><small>Bài sau</small>Tô màu cụm lắp</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Quét khung</a></li><li><a href="#buoc-2">Kiểm tra mối nối</a></li><li><a href="#buoc-3">Xếp thanh lên cây phôi</a></li><li><a href="#buoc-4">Xem đường cắt trên phôi</a></li><li><a href="#buoc-5">Xuất gói cho xưởng</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>

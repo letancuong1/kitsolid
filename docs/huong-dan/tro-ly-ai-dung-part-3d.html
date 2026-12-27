@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trợ lý AI: dựng Part SOLIDWORKS từ ảnh bản vẽ | KitSolid</title>
+<meta name="description" content="Đăng nhập Claude ngay trong KitSolid, gửi ảnh bản vẽ hoặc mô tả bằng tiếng Việt để dựng Part SOLIDWORKS, tự kiểm và sửa theo số đo.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/tro-ly-ai-dung-part-3d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Trợ lý AI: dựng Part SOLIDWORKS từ ảnh bản vẽ | KitSolid">
+<meta property="og:description" content="Đăng nhập Claude ngay trong KitSolid, gửi ảnh bản vẽ hoặc mô tả bằng tiếng Việt để dựng Part SOLIDWORKS, tự kiểm và sửa theo số đo.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/tro-ly-ai-dung-part-3d">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Trợ lý AI","item":"https://kitsyapp.com/huong-dan/tro-ly-ai-dung-part-3d"}]},{"@type":"TechArticle","headline":"Dựng Part 3D từ ảnh bản vẽ bằng Trợ lý AI","description":"Đăng nhập Claude ngay trong KitSolid, gửi ảnh bản vẽ hoặc mô tả bằng tiếng Việt để dựng Part SOLIDWORKS, tự kiểm và sửa theo số đo.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/tro-ly-ai-dung-part-3d","mainEntityOfPage":"https://kitsyapp.com/huong-dan/tro-ly-ai-dung-part-3d","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Công cụ Desktop"}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d" aria-current="page">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Dựng Part 3D từ ảnh bản vẽ bằng Trợ lý AI</h1>
+<p class="lead">Bạn đăng nhập Claude ngay trong KitSolid, gửi ảnh bản vẽ hoặc mô tả bằng tiếng Việt. KitSolid nhận lệnh, dựng Part mới trong SOLIDWORKS rồi gửi số đo lại để Claude đối chiếu.</p>
+<p class="g-meta"><span class="path"><span>KitSolid Desktop</span><span>Trợ lý AI</span></span></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>KitSolid Desktop 9.0.24 trở lên, SOLIDWORKS đang mở</li><li>Tài khoản Claude, dùng được bản miễn phí trong hạn mức của Claude</li><li>Ảnh bản vẽ rõ kích thước, hoặc mô tả đủ số đo</li></ul></section>
+
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Đăng nhập Claude</h3><p>Mở SOLIDWORKS trước, sau đó chọn <b class="ui">Trợ lý AI</b> trong KitSolid và đăng nhập tài khoản Claude của bạn. Không cần khóa API.</p></li>
+<li id="buoc-2"><h3>Bật tự động dựng</h3><p>Trong <b class="ui">Tùy chọn</b>, chọn <b class="ui">Chỉ Claude Web</b> và bật <b class="ui">Tự động dựng 3D</b>.</p></li>
+<li id="buoc-3"><h3>Gửi bản vẽ hoặc mô tả</h3><p>Đính kèm ảnh rõ kích thước và ghi yêu cầu. Nếu chưa có bản vẽ, mô tả hình dạng bằng lời, càng đủ số đo càng tốt.</p><blockquote>Dựng mặt bích Ø120 mm, dày 12 mm, lỗ tâm Ø40 mm. Tạo 4 lỗ xuyên Ø10 mm cách đều trên đường tròn Ø90 mm.</blockquote></li>
+<li id="buoc-4"><h3>Cho Claude tự kiểm</h3><p>Bật <b class="ui">Tự kiểm và sửa</b>, chọn từ 1 đến 5 lượt. Nếu bật gửi ảnh, Claude xem được 6 hình chiếu, 2 góc 3D và các mặt cắt để so với yêu cầu.</p><figure class="plain"><img src="/assets/img/ai-review.webp" alt="Ảnh kiểm tra KitSolid gửi cho Claude: sáu hình chiếu, hai góc 3D và các mặt cắt của một chi tiết tấm" width="1000" height="1383" loading="lazy" decoding="async"></figure></li>
+<li id="buoc-5"><h3>Sửa tiếp trên Part đang mở</h3><p>Nhắn thêm trong cùng khung chat. KitSolid sửa ngay trên Part vừa dựng.</p><blockquote>Dựng tiếp, vát mép ngoài phía trên 1 mm, góc 45°.</blockquote></li>
+</ol></section>
+
+
+
+<section class="done"><h2>Kết quả đúng</h2><p>SOLIDWORKS có một Part mới. Trước khi lưu, bạn đã so kích thước, vị trí lỗ và biên dạng với bản vẽ gốc.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Dựng từ tệp STL hoặc STEP</h3><p>Chọn <b class="ui">Dựng từ STL / STEP</b>. KitSolid xử lý tệp trên máy, không tải tệp lên chat. STL được đọc theo milimét, STEP giữ đơn vị gốc.</p><h3>Claude báo hết lượt</h3><p>Tài khoản miễn phí có hạn mức do Claude quy định. Chờ đến lượt mới hoặc dùng gói trả phí của Claude. KitSolid và SOLIDWORKS dùng giấy phép riêng.</p><h3>Kết quả sai một kích thước</h3><p>Nhắn rõ kích thước nào sai và giá trị đúng. AI có thể đọc nhầm chữ mờ trên ảnh, vì vậy luôn đo lại trước khi đưa vào sản xuất.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/xuat-3d-html" rel="prev"><small>Bài trước</small>Xuất 3D cho khách</a><a href="/huong-dan/cai-add-in-solidworks" rel="next"><small>Bài sau</small>Cài Add-in</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Đăng nhập Claude</a></li><li><a href="#buoc-2">Bật tự động dựng</a></li><li><a href="#buoc-3">Gửi bản vẽ hoặc mô tả</a></li><li><a href="#buoc-4">Cho Claude tự kiểm</a></li><li><a href="#buoc-5">Sửa tiếp trên Part đang mở</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>

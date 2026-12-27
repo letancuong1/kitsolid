@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sửa thuộc tính SOLIDWORKS hàng loạt | KitSolid</title>
+<meta name="description" content="Đọc, sửa và ghi custom property cho nhiều part SOLIDWORKS trên một bảng: mã dự án, vật liệu, mô tả. Xem trước thay đổi rồi mới ghi vào file.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Sửa thuộc tính SOLIDWORKS hàng loạt | KitSolid">
+<meta property="og:description" content="Đọc, sửa và ghi custom property cho nhiều part SOLIDWORKS trên một bảng: mã dự án, vật liệu, mô tả. Xem trước thay đổi rồi mới ghi vào file.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Sửa thuộc tính","item":"https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat"}]},{"@type":"TechArticle","headline":"Sửa thuộc tính cho nhiều file cùng lúc","description":"Đọc, sửa và ghi custom property cho nhiều part SOLIDWORKS trên một bảng: mã dự án, vật liệu, mô tả. Xem trước thay đổi rồi mới ghi vào file.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat","mainEntityOfPage":"https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Công cụ Desktop"},{"@type":"VideoObject","name":"Sửa thuộc tính hàng loạt","description":"Đọc, sửa và ghi custom property cho nhiều part SOLIDWORKS trên một bảng: mã dự án, vật liệu, mô tả. Xem trước thay đổi rồi mới ghi vào file.","thumbnailUrl":"https://kitsyapp.com/media/thuoctinh.webp","contentUrl":"https://kitsyapp.com/media/thuoctinh-huong-dan.mp4","uploadDate":"2026-12-10T00:00:00+07:00","duration":"PT0M24S","inLanguage":"vi","hasPart":[{"@type":"Clip","name":"Đọc giá trị","startOffset":0,"endOffset":8,"url":"https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat#video"},{"@type":"Clip","name":"Áp mã mới","startOffset":8,"endOffset":15,"url":"https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat#video"},{"@type":"Clip","name":"Ghi và đọc lại","startOffset":15,"endOffset":24,"url":"https://kitsyapp.com/huong-dan/sua-thuoc-tinh-hang-loat#video"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat" aria-current="page">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Sửa thuộc tính cho nhiều file cùng lúc</h1>
+<p class="lead">Thuộc tính của cả lô hiện trên một bảng. Bạn sửa mã dự án, vật liệu hoặc mô tả cho nhiều dòng, xem trước rồi mới ghi vào file.</p>
+<p class="g-meta"><span class="path"><span>Trang chủ</span><span>chọn nguồn</span><span>Thuộc tính</span></span><a class="more" href="/thuc-hanh?bai=thuoc-tinh">Bấm thử bài này trên web <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg></a></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>Các file đang không bị khóa chỉ đọc</li><li>Bản sao lưu nếu bạn sửa cả dự án lần đầu</li></ul></section>
+<section class="g-video" id="video"><h2>Xem video <small>0:24</small></h2>
+<video controls preload="none" playsinline poster="/media/thuoctinh.webp" width="1256" height="659" aria-label="Sửa thuộc tính hàng loạt"><source src="/media/thuoctinh-huong-dan.mp4" type="video/mp4"><track kind="captions" srclang="vi" label="Tiếng Việt" src="/media/thuoctinh-vi.vtt" default></video>
+<p class="marks"><button type="button" data-seek="0"><b>0:00</b> Đọc giá trị</button><button type="button" data-seek="8"><b>0:08</b> Áp mã mới</button><button type="button" data-seek="15"><b>0:15</b> Ghi và đọc lại</button></p>
+</section>
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Đọc giá trị hiện có</h3><p>Mở <b class="ui">Thuộc tính</b> và bấm <b class="ui">Đọc giá trị</b>. Bật <b class="ui">Thư mục con</b> nếu các part nằm ở nhiều cấp.</p><figure class="shot"><a href="/assets/ui/props.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/props.webp" alt="Đọc giá trị hiện có: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:0%"><i class="redline" style="left:70.658%;top:42%;width:18.158%;height:13.143%"></i></a></figure></li>
+<li id="buoc-2"><h3>Chọn dòng và cột cần sửa</h3><p>Bấm chọn các file trong bảng. Ở khung <b class="ui">Sửa nhanh</b>, chọn <b class="ui">Cột cần sửa</b>, ví dụ Mã dự án.</p><figure class="shot"><a href="/assets/ui/propsCode.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/propsCode.webp" alt="Chọn dòng và cột cần sửa: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:-35.143%"><i class="redline" style="left:62.5%;top:44.286%;width:33.947%;height:11.429%"></i></a></figure></li>
+<li id="buoc-3"><h3>Nhập giá trị và áp vào lưới</h3><p>Nhập giá trị mới, có thể chèn sẵn {Vật liệu} hay {Mô tả}. Bấm <b class="ui">Áp vào lưới</b> để xem trước. Bước này chưa ghi vào file.</p><figure class="shot"><a href="/assets/ui/propsCode.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/propsCode.webp" alt="Nhập giá trị và áp vào lưới: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:-50.286%"><i class="redline" style="left:62.237%;top:43.429%;width:34.474%;height:13.143%"></i></a></figure></li>
+<li id="buoc-4"><h3>Ghi vào file rồi đọc lại</h3><p>Xem số ô ở thẻ <b class="ui">Đã sửa</b>. Đúng thì bấm <b class="ui">Ghi vào file</b>, sau đó <b class="ui">Đọc giá trị</b> lần nữa để đối chiếu.</p><figure class="shot"><a href="/assets/ui/propsDone.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/propsDone.webp" alt="Ghi vào file rồi đọc lại: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:-111.429%"><i class="redline" style="left:75.658%;top:87.143%;width:22.895%;height:12.571%"></i></a></figure></li>
+</ol></section>
+
+
+
+<section class="done"><h2>Kết quả đúng</h2><p>Đọc lại bảng, các file đã chọn mang giá trị mới và những dòng khác giữ nguyên.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Nút Ghi vào file bị mờ</h3><p>Cần đọc dữ liệu và áp giá trị vào lưới trước. Nếu vẫn mờ, kiểm tra file có đang ở chế độ chỉ đọc hoặc do người khác mở.</p><h3>Muốn gửi bảng cho đồng nghiệp</h3><p>Bấm <b class="ui">Xuất CSV</b> để lưu bảng thuộc tính và mở bằng Excel.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/kiem-tra-file-solidworks" rel="prev"><small>Bài trước</small>Kiểm tra file</a><a href="/huong-dan/nesting-tam" rel="next"><small>Bài sau</small>Nesting tấm</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Đọc giá trị hiện có</a></li><li><a href="#buoc-2">Chọn dòng và cột cần sửa</a></li><li><a href="#buoc-3">Nhập giá trị và áp vào lưới</a></li><li><a href="#buoc-4">Ghi vào file rồi đọc lại</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>

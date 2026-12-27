@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xuất mô hình SOLIDWORKS sang HTML 3D cho khách xem | KitSolid</title>
+<meta name="description" content="Xuất part hoặc cụm lắp SOLIDWORKS thành một tệp HTML. Khách mở bằng trình duyệt để xoay, phân rã và xem từng chi tiết, không cần cài phần mềm CAD.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/xuat-3d-html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Xuất mô hình SOLIDWORKS sang HTML 3D cho khách xem | KitSolid">
+<meta property="og:description" content="Xuất part hoặc cụm lắp SOLIDWORKS thành một tệp HTML. Khách mở bằng trình duyệt để xoay, phân rã và xem từng chi tiết, không cần cài phần mềm CAD.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/xuat-3d-html">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Xuất 3D cho khách","item":"https://kitsyapp.com/huong-dan/xuat-3d-html"}]},{"@type":"TechArticle","headline":"Gửi mô hình 3D bằng một tệp HTML","description":"Xuất part hoặc cụm lắp SOLIDWORKS thành một tệp HTML. Khách mở bằng trình duyệt để xoay, phân rã và xem từng chi tiết, không cần cài phần mềm CAD.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/xuat-3d-html","mainEntityOfPage":"https://kitsyapp.com/huong-dan/xuat-3d-html","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Công cụ Desktop"},{"@type":"VideoObject","name":"Xuất mô hình 3D cho khách","description":"Xuất part hoặc cụm lắp SOLIDWORKS thành một tệp HTML. Khách mở bằng trình duyệt để xoay, phân rã và xem từng chi tiết, không cần cài phần mềm CAD.","thumbnailUrl":"https://kitsyapp.com/media/xuat3d.webp","contentUrl":"https://kitsyapp.com/media/xuat3d-huong-dan.mp4","uploadDate":"2026-12-10T00:00:00+07:00","duration":"PT0M30S","inLanguage":"vi","hasPart":[{"@type":"Clip","name":"Đọc mô hình","startOffset":0,"endOffset":8,"url":"https://kitsyapp.com/huong-dan/xuat-3d-html#video"},{"@type":"Clip","name":"Thông tin gửi khách","startOffset":8,"endOffset":15,"url":"https://kitsyapp.com/huong-dan/xuat-3d-html#video"},{"@type":"Clip","name":"Nơi lưu","startOffset":15,"endOffset":22,"url":"https://kitsyapp.com/huong-dan/xuat-3d-html#video"},{"@type":"Clip","name":"Xuất và kiểm tra","startOffset":22,"endOffset":30,"url":"https://kitsyapp.com/huong-dan/xuat-3d-html#video"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html" aria-current="page">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Gửi mô hình 3D bằng một tệp HTML</h1>
+<p class="lead">Tệp HTML chứa cả mô hình lẫn trình xem. Khách mở bằng trình duyệt, xoay, phân rã cụm và kéo từng chi tiết ra xem mà không cần cài SOLIDWORKS.</p>
+<p class="g-meta"><span class="path"><span>Trang chủ</span><span>chọn nguồn</span><span>Xuất 3D</span></span><a class="more" href="/thuc-hanh?bai=xuat-3d">Bấm thử bài này trên web <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg></a></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>Part hoặc cụm lắp đã lưu</li><li>Ẩn trước những chi tiết không muốn gửi</li></ul></section>
+<section class="g-video" id="video"><h2>Xem video <small>0:30</small></h2>
+<video controls preload="none" playsinline poster="/media/xuat3d.webp" width="862" height="672" aria-label="Xuất mô hình 3D cho khách"><source src="/media/xuat3d-huong-dan.mp4" type="video/mp4"><track kind="captions" srclang="vi" label="Tiếng Việt" src="/media/xuat3d-vi.vtt" default></video>
+<p class="marks"><button type="button" data-seek="0"><b>0:00</b> Đọc mô hình</button><button type="button" data-seek="8"><b>0:08</b> Thông tin gửi khách</button><button type="button" data-seek="15"><b>0:15</b> Nơi lưu</button><button type="button" data-seek="22"><b>0:22</b> Xuất và kiểm tra</button></p>
+</section>
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Đọc mô hình</h3><p>Mở <b class="ui">Xuất 3D</b>. Kiểm tra tên ở thẻ <b class="ui">Mô hình</b>. Nếu chưa đúng, bấm <b class="ui">Đọc lại</b>.</p><figure class="shot"><a href="/assets/ui/share.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/share.webp" alt="Đọc mô hình: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:0%"><i class="redline" style="left:84.079%;top:29.429%;width:12.105%;height:11.429%"></i></a></figure></li>
+<li id="buoc-2"><h3>Điền thông tin gửi khách</h3><p>Đặt <b class="ui">Tên hiển thị cho khách</b> và tên công ty. Thêm ghi chú nếu muốn khách chú ý một khu vực.</p><figure class="shot"><a href="/assets/ui/share.webp" data-zoom-img style="aspect-ratio:1298/597"><img src="/assets/ui/share.webp" alt="Điền thông tin gửi khách: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:100.154%;left:-0.154%;top:-9.045%"><i class="redline" style="left:2.234%;top:31.826%;width:96.148%;height:36.348%"></i></a></figure></li>
+<li id="buoc-3"><h3>Chọn nơi lưu và nội dung</h3><p>Bấm <b class="ui">Chọn…</b> để đặt tên tệp HTML. Bật <b class="ui">Bỏ chi tiết đang ẩn</b> để không gửi phần đã ẩn. Bật <b class="ui">Xuất màu chi tiết</b> để giữ màu.</p><figure class="shot"><a href="/assets/ui/shareTitle.webp" data-zoom-img style="aspect-ratio:1298/597"><img src="/assets/ui/shareTitle.webp" alt="Chọn nơi lưu và nội dung: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:100.154%;left:-0.154%;top:-23.953%"><i class="redline" style="left:2.234%;top:60.637%;width:96.148%;height:22.111%"></i></a></figure></li>
+<li id="buoc-4"><h3>Xuất và tự mở thử</h3><p>Bấm <b class="ui">Xuất file 3D</b>. Mở tệp bằng trình duyệt, xoay thử, kéo thanh Phân rã và bấm vào vài chi tiết trước khi gửi.</p><figure class="shot"><a href="/assets/ui/shareColor.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/shareColor.webp" alt="Xuất và tự mở thử: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:-111.429%"><i class="redline" style="left:77.895%;top:82.857%;width:20.395%;height:13.714%"></i></a></figure></li>
+</ol></section>
+
+<figure class="plain"><img src="/assets/img/explode-shade.webp" alt="Cụm Ariadne phân rã trong trình xem 3D" width="1600" height="1440" loading="lazy" decoding="async"><figcaption><a href="/Ariadne" target="_blank" rel="noopener">Mở tệp HTML mẫu của cụm Ariadne</a> để xem đúng thứ khách sẽ thấy.</figcaption></figure>
+
+<section class="done"><h2>Kết quả đúng</h2><p>Tệp HTML mở được trong trình duyệt, đúng cụm lắp, đúng màu và không lộ chi tiết bạn đã ẩn.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Thẻ Mô hình báo chưa mở tài liệu</h3><p>Đưa đúng tài liệu lên trước trong SOLIDWORKS, lưu lại rồi bấm Đọc lại.</p><h3>Khách mở trên điện thoại được không?</h3><p>Được, nếu trình duyệt hỗ trợ WebGL. Một số ứng dụng nhắn tin không cho mở thẳng tệp HTML, khi đó khách cần tải tệp về rồi mở bằng trình duyệt.</p><h3>Khách có lấy lại được tệp CAD không?</h3><p>Tệp chỉ chứa lưới hiển thị, không có cây tính năng SOLIDWORKS. Lưới vẫn mang hình dạng thật, nên chỉ gửi những phần bạn đồng ý chia sẻ.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/to-mau-cum-lap" rel="prev"><small>Bài trước</small>Tô màu cụm lắp</a><a href="/huong-dan/tro-ly-ai-dung-part-3d" rel="next"><small>Bài sau</small>Trợ lý AI</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Đọc mô hình</a></li><li><a href="#buoc-2">Điền thông tin gửi khách</a></li><li><a href="#buoc-3">Chọn nơi lưu và nội dung</a></li><li><a href="#buoc-4">Xuất và tự mở thử</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>

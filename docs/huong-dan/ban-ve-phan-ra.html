@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tạo bản vẽ phân rã trong SOLIDWORKS | KitSolid</title>
+<meta name="description" content="Tạo Exploded View cho cụm lắp SOLIDWORKS: chọn khoảng cách, kiểu chồng trục hoặc toả tâm, bật đường gióng và số vị trí.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/ban-ve-phan-ra">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Tạo bản vẽ phân rã trong SOLIDWORKS | KitSolid">
+<meta property="og:description" content="Tạo Exploded View cho cụm lắp SOLIDWORKS: chọn khoảng cách, kiểu chồng trục hoặc toả tâm, bật đường gióng và số vị trí.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/ban-ve-phan-ra">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Bản vẽ phân rã","item":"https://kitsyapp.com/huong-dan/ban-ve-phan-ra"}]},{"@type":"TechArticle","headline":"Tạo hình phân rã cho cụm lắp","description":"Tạo Exploded View cho cụm lắp SOLIDWORKS: chọn khoảng cách, kiểu chồng trục hoặc toả tâm, bật đường gióng và số vị trí.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/ban-ve-phan-ra","mainEntityOfPage":"https://kitsyapp.com/huong-dan/ban-ve-phan-ra","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Trong SOLIDWORKS"}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra" aria-current="page">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Tạo hình phân rã cho cụm lắp</h1>
+<p class="lead">Công cụ tách cụm lắp thành hình phân rã thật trong SOLIDWORKS (Exploded View), kèm đường gióng để thấy chi tiết nào lắp vào đâu.</p>
+<p class="g-meta"><span class="path"><span>SOLIDWORKS</span><span>tab KITSOLID</span><span>Bản vẽ phân rã</span></span><a class="more" href="/thuc-hanh?bai=phan-ra">Bấm thử bài này trên web <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg></a></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>Cụm lắp đang mở và đã lưu</li><li>Bản sao nếu cụm đã có sẵn các bước phân rã</li></ul></section>
+
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Kiểm tra cụm đang mở</h3><p>Tên cụm nằm ở góc trên bên trái. Mở đúng cụm lắp trước khi chạy.</p><figure class="shot"><a href="/assets/ui/explode.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/explode.webp" alt="Kiểm tra cụm đang mở: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:0%;top:0%"><i class="redline" style="left:1.447%;top:0.286%;width:45.395%;height:18.857%"></i></a></figure></li>
+<li id="buoc-2"><h3>Chọn khoảng cách và kiểu</h3><p>Kéo thanh <b class="ui">Khoảng cách tháo rời</b>. Chọn <b class="ui">Chồng trục</b> cho cụm lắp dọc trục, <b class="ui">Toả tâm</b> cho cụm dạng khung.</p><figure class="shot"><a href="/assets/ui/explode.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/explode.webp" alt="Chọn khoảng cách và kiểu: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-34.474%;top:-4.571%"><i class="redline" style="left:23.026%;top:27.143%;width:53.947%;height:45.714%"></i></a></figure></li>
+<li id="buoc-3"><h3>Bật đường gióng</h3><p>Bật <b class="ui">Đường gióng</b> để nối chi tiết với vị trí lắp. Chỉ bật <b class="ui">Dựng lại cách tháo</b> khi muốn thay các bước phân rã đang có.</p><figure class="shot"><a href="/assets/ui/explode.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/explode.webp" alt="Bật đường gióng: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-34.474%;top:-42%"><i class="redline" style="left:23.026%;top:34.857%;width:53.947%;height:30.286%"></i></a></figure></li>
+<li id="buoc-4"><h3>Phân rã rồi kiểm tra</h3><p>Bấm <b class="ui">Phân rã 3D</b>. Xoay cụm để xem thứ tự và khoảng cách, chỉnh lại nếu chi tiết còn chồng nhau, sau đó lưu bản lắp.</p><figure class="shot"><a href="/assets/ui/explode.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/explode.webp" alt="Phân rã rồi kiểm tra: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:-111.429%"><i class="redline" style="left:82.632%;top:84.857%;width:15.395%;height:12.571%"></i></a></figure></li>
+</ol></section>
+
+
+<figure class="plain"><img src="/assets/img/explode-line.webp" alt="Hình phân rã nét vẽ của cụm Press cutter Ariadne" width="1600" height="1440" loading="lazy" decoding="async"><figcaption>Cụm Ariadne sau khi phân rã.</figcaption></figure>
+<section class="done"><h2>Kết quả đúng</h2><p>Exploded View có trong cấu hình của cụm lắp, đọc được thứ tự tháo và sẵn sàng đưa vào bản vẽ.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Chi tiết vẫn chồng lên nhau</h3><p>Tăng khoảng cách hoặc đổi kiểu phân rã. Cụm có nhiều cụm con thường rõ hơn với kiểu Toả tâm.</p><h3>Đường gióng đi lạc</h3><p>Đường gióng còn ở giai đoạn thử nghiệm. Xem lại trên mô hình trước khi giao bản vẽ.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/tim-file-thieu-tham-chieu" rel="prev"><small>Bài trước</small>Tìm file thiếu</a><a href="/huong-dan/lap-bu-long-tu-dong" rel="next"><small>Bài sau</small>Lắp bu lông</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Kiểm tra cụm đang mở</a></li><li><a href="#buoc-2">Chọn khoảng cách và kiểu</a></li><li><a href="#buoc-3">Bật đường gióng</a></li><li><a href="#buoc-4">Phân rã rồi kiểm tra</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<script>if(/github\.io$/.test(location.hostname))location.replace('https://kitsyapp.com'+location.pathname.replace(/^\/kitsolid(?=\/)/,'')+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nesting tấm: xếp chi tiết SOLIDWORKS và xuất DXF | KitSolid</title>
+<meta name="description" content="Xếp chi tiết kim loại tấm từ SOLIDWORKS lên khổ tôn, đặt khe hở, lề, kerf, góc xoay rồi xuất DXF cho máy cắt. Kèm ví dụ 600 chi tiết trên 4 tấm.">
+<link rel="canonical" href="https://kitsyapp.com/huong-dan/nesting-tam">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitSolid">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Nesting tấm: xếp chi tiết SOLIDWORKS và xuất DXF | KitSolid">
+<meta property="og:description" content="Xếp chi tiết kim loại tấm từ SOLIDWORKS lên khổ tôn, đặt khe hở, lề, kerf, góc xoay rồi xuất DXF cho máy cắt. Kèm ví dụ 600 chi tiết trên 4 tấm.">
+<meta property="og:url" content="https://kitsyapp.com/huong-dan/nesting-tam">
+<meta property="og:image" content="https://kitsyapp.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/base.css?v=2c44ffbf">
+<link rel="stylesheet" href="/assets/css/guide.css?v=ac223e81">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kitsyapp.com/#org","name":"KitSolid","url":"https://kitsyapp.com/","logo":"https://kitsyapp.com/assets/img/icon-512.png","email":"hotro@kitsolid.vn"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://kitsyapp.com/"},{"@type":"ListItem","position":2,"name":"Hướng dẫn","item":"https://kitsyapp.com/huong-dan"},{"@type":"ListItem","position":3,"name":"Nesting tấm","item":"https://kitsyapp.com/huong-dan/nesting-tam"}]},{"@type":"TechArticle","headline":"Xếp chi tiết lên tấm và xuất DXF","description":"Xếp chi tiết kim loại tấm từ SOLIDWORKS lên khổ tôn, đặt khe hở, lề, kerf, góc xoay rồi xuất DXF cho máy cắt. Kèm ví dụ 600 chi tiết trên 4 tấm.","inLanguage":"vi","url":"https://kitsyapp.com/huong-dan/nesting-tam","mainEntityOfPage":"https://kitsyapp.com/huong-dan/nesting-tam","image":"https://kitsyapp.com/assets/img/og.png","author":{"@id":"https://kitsyapp.com/#org"},"publisher":{"@id":"https://kitsyapp.com/#org"},"about":{"@type":"SoftwareApplication","name":"KitSolid Desktop V9","operatingSystem":"Windows","applicationCategory":"DesignApplication","softwareVersion":"9.0.25"},"articleSection":"Công cụ Desktop"},{"@type":"VideoObject","name":"Xếp chi tiết trên tấm","description":"Xếp chi tiết kim loại tấm từ SOLIDWORKS lên khổ tôn, đặt khe hở, lề, kerf, góc xoay rồi xuất DXF cho máy cắt. Kèm ví dụ 600 chi tiết trên 4 tấm.","thumbnailUrl":"https://kitsyapp.com/media/nesting.webp","contentUrl":"https://kitsyapp.com/media/nesting-huong-dan.mp4","uploadDate":"2026-12-10T00:00:00+07:00","duration":"PT0M29S","inLanguage":"vi","hasPart":[{"@type":"Clip","name":"Đọc chi tiết","startOffset":0,"endOffset":8,"url":"https://kitsyapp.com/huong-dan/nesting-tam#video"},{"@type":"Clip","name":"Khai báo khổ phôi","startOffset":8,"endOffset":15,"url":"https://kitsyapp.com/huong-dan/nesting-tam#video"},{"@type":"Clip","name":"Chiều xoay và đầu ra","startOffset":15,"endOffset":22,"url":"https://kitsyapp.com/huong-dan/nesting-tam#video"},{"@type":"Clip","name":"Chạy và đối chiếu","startOffset":22,"endOffset":29,"url":"https://kitsyapp.com/huong-dan/nesting-tam#video"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#noi-dung">Bỏ qua điều hướng</a>
+<header class="top">
+<a class="brand" href="/" aria-label="KitSolid, về trang chủ"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a>
+<nav class="links" aria-label="Điều hướng chính"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a></nav>
+<a class="btn small" href="/#tai-ve">Tải về</a>
+<details class="menu"><summary aria-label="Mở menu"><i></i></summary><nav aria-label="Menu"><a href="/#tinh-nang">Công cụ</a><a href="/huong-dan" aria-current="page">Hướng dẫn</a><a href="/thuc-hanh">Thực hành</a><a href="/mobile/">Mobile</a><a href="/#faq">Hỏi đáp</a><a href="/#tai-ve">Tải KitSolid V9</a></nav></details>
+</header>
+<main id="noi-dung">
+<div class="g-wrap">
+<aside class="g-side"><details data-side><summary>Mục lục hướng dẫn</summary><nav aria-label="Mục lục hướng dẫn"><h2>Bắt đầu</h2><ul><li><a href="/huong-dan/cai-dat-kitsolid">Cài đặt</a></li><li><a href="/huong-dan/kich-hoat-giay-phep">Dùng thử và giấy phép</a></li><li><a href="/huong-dan/chon-cum-lap-nguon">Chọn cụm lắp nguồn</a></li></ul><h2>Công cụ Desktop</h2><ul><li><a href="/huong-dan/xuat-ban-ve-tu-cum-lap">Bản vẽ từ lắp</a></li><li><a href="/huong-dan/kiem-tra-file-solidworks">Kiểm tra file</a></li><li><a href="/huong-dan/sua-thuoc-tinh-hang-loat">Sửa thuộc tính</a></li><li><a href="/huong-dan/nesting-tam" aria-current="page">Nesting tấm</a></li><li><a href="/huong-dan/nesting-ong">Nesting ống</a></li><li><a href="/huong-dan/to-mau-cum-lap">Tô màu cụm lắp</a></li><li><a href="/huong-dan/xuat-3d-html">Xuất 3D cho khách</a></li><li><a href="/huong-dan/tro-ly-ai-dung-part-3d">Trợ lý AI</a></li></ul><h2>Trong SOLIDWORKS</h2><ul><li><a href="/huong-dan/cai-add-in-solidworks">Cài Add-in</a></li><li><a href="/huong-dan/tim-file-thieu-tham-chieu">Tìm file thiếu</a></li><li><a href="/huong-dan/ban-ve-phan-ra">Bản vẽ phân rã</a></li><li><a href="/huong-dan/lap-bu-long-tu-dong">Lắp bu lông</a></li><li><a href="/huong-dan/chat-ai-solidworks">Chat AI</a></li></ul></nav></details></aside>
+<article class="guide">
+<nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span>/</span><a href="/huong-dan">Hướng dẫn</a></nav>
+<h1>Xếp chi tiết lên tấm và xuất DXF</h1>
+<p class="lead">KitSolid lấy biên dạng trải phẳng của từng chi tiết tấm, nhân số lượng theo cụm lắp rồi xếp lên khổ tôn của xưởng.</p>
+<p class="g-meta"><span class="path"><span>Trang chủ</span><span>chọn cụm lắp</span><span>Xếp tấm</span></span><a class="more" href="/thuc-hanh?bai=xep-phoi">Bấm thử bài này trên web <svg class="ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.5 15 10l-4.500 4.500"/></svg></a></p>
+<section class="need"><h2>Cần chuẩn bị</h2><ul><li>Chi tiết kim loại tấm có hình trải phẳng</li><li>Khổ tôn, bề rộng mạch cắt và khe hở của máy cắt</li></ul></section>
+<section class="g-video" id="video"><h2>Xem video <small>0:29</small></h2>
+<video controls preload="none" playsinline poster="/media/nesting.webp" width="1280" height="671" aria-label="Xếp chi tiết trên tấm"><source src="/media/nesting-huong-dan.mp4" type="video/mp4"><track kind="captions" srclang="vi" label="Tiếng Việt" src="/media/nesting-vi.vtt" default></video>
+<p class="marks"><button type="button" data-seek="0"><b>0:00</b> Đọc chi tiết</button><button type="button" data-seek="8"><b>0:08</b> Khai báo khổ phôi</button><button type="button" data-seek="15"><b>0:15</b> Chiều xoay và đầu ra</button><button type="button" data-seek="22"><b>0:22</b> Chạy và đối chiếu</button></p>
+</section>
+<section><h2 id="cac-buoc">Các bước</h2><ol class="steps">
+<li id="buoc-1"><h3>Đọc chi tiết tấm</h3><p>Mở <b class="ui">Xếp tấm</b> và bấm <b class="ui">Đọc lại</b>. Mỗi thẻ ghi kích thước, chiều dày và số lượng. Số lượng bằng số trong cụm lắp nhân với <b class="ui">Số lượng bộ/máy</b>.</p><figure class="shot"><a href="/assets/ui/NestingWizardForm.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/NestingWizardForm.webp" alt="Đọc chi tiết tấm: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-0.395%;top:0%"><i class="redline" style="left:44.737%;top:43.429%;width:10.526%;height:9.714%"></i></a></figure></li>
+<li id="buoc-2"><h3>Khai báo khổ tôn</h3><p>Chọn khổ có sẵn hoặc nhập <b class="ui">Rộng</b> và <b class="ui">Dài</b>. Điền <b class="ui">Khe hở</b>, <b class="ui">Lề tấm</b> và <b class="ui">Kerf</b> theo máy cắt của bạn.</p><figure class="shot"><a href="/assets/ui/nestLoaded.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/nestLoaded.webp" alt="Khai báo khổ tôn: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:0%;top:-52%"><i class="redline" style="left:0.921%;top:23.714%;width:55.263%;height:52.571%"></i></a></figure></li>
+<li id="buoc-3"><h3>Kiểm tra số lượng và góc xoay</h3><p>Bấm ô <b class="ui">SL</b> trên thẻ để sửa số lượng. Tắt <b class="ui">Cho phép xoay tự do</b> nếu tôn có thớ hoặc vân phải giữ chiều.</p><figure class="shot"><a href="/assets/ui/nestLoaded.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/nestLoaded.webp" alt="Kiểm tra số lượng và góc xoay: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-46.974%;top:-26.857%"><i class="redline" style="left:14.211%;top:19.143%;width:71.579%;height:61.429%"></i></a></figure></li>
+<li id="buoc-4"><h3>Bắt đầu xếp</h3><p>Bấm <b class="ui">Bắt đầu xếp</b>. Trong ví dụ này, 600 chi tiết tôn 0,8 mm cần 4 tấm 1.250 × 2.500 mm, tận dụng trung bình 63,3% vì tấm cuối còn trống nhiều.</p><figure class="shot"><a href="/assets/ui/nestLoaded.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/nestLoaded.webp" alt="Bắt đầu xếp: vùng cần thao tác trên màn hình KitSolid V9" width="1300" height="740" loading="lazy" decoding="async" style="width:171.053%;left:-71.053%;top:-111.429%"><i class="redline" style="left:81.711%;top:86%;width:16.316%;height:12.571%"></i></a></figure></li>
+<li id="buoc-5"><h3>Đối chiếu sơ đồ và xuất</h3><p>Kiểm tra ô <b class="ui">Miếng đã xếp</b> đủ số lượng, xem hướng đặt trên từng tấm rồi bấm <b class="ui">Xuất kết quả</b>. Dùng DXF cho máy cắt, PDF để in và Excel để thống kê.</p><figure class="shot"><a href="/assets/ui/nestPlan.webp" data-zoom-img style="aspect-ratio:760/350"><img src="/assets/ui/nestPlan.webp" alt="Đối chiếu sơ đồ và xuất: vùng cần thao tác trên màn hình KitSolid V9" width="1280" height="720" loading="lazy" decoding="async" style="width:168.421%;left:-68.421%;top:0%"><i class="redline" style="left:80.658%;top:2.571%;width:17.105%;height:12%"></i></a></figure></li>
+</ol></section>
+
+
+
+<section class="done"><h2>Kết quả đúng</h2><p>Sơ đồ xếp đủ số lượng, vừa khổ tôn đã khai báo và bạn có tệp DXF cho từng tấm.</p></section>
+<section class="fix"><h2 id="xu-ly">Khi kết quả chưa đúng</h2><h3>Chi tiết không được đưa vào xếp</h3><p>Chi tiết phải có hình trải phẳng. Mở part và kiểm tra Flat-Pattern, sau đó bấm Đọc lại.</p><h3>Chi tiết lớn hơn tấm</h3><p>Phần dùng được là khổ tôn trừ lề hai bên. Đổi khổ tôn hoặc giảm lề nếu máy cho phép.</p><h3>Vì sao tấm cuối tận dụng thấp?</h3><p>Tấm cuối chỉ chứa phần còn lại. Nhìn mức tận dụng của các tấm đầu để đánh giá cách xếp, trong ví dụ là 83,6%.</p></section>
+<nav class="pager" aria-label="Bài trước và bài sau"><a href="/huong-dan/sua-thuoc-tinh-hang-loat" rel="prev"><small>Bài trước</small>Sửa thuộc tính</a><a href="/huong-dan/nesting-ong" rel="next"><small>Bài sau</small>Nesting ống</a></nav>
+</article>
+<aside class="g-toc" aria-label="Trong bài này"><h2>Trong bài này</h2><ol><li><a href="#buoc-1">Đọc chi tiết tấm</a></li><li><a href="#buoc-2">Khai báo khổ tôn</a></li><li><a href="#buoc-3">Kiểm tra số lượng và góc xoay</a></li><li><a href="#buoc-4">Bắt đầu xếp</a></li><li><a href="#buoc-5">Đối chiếu sơ đồ và xuất</a></li></ol><a href="#xu-ly">Khi kết quả chưa đúng</a></aside>
+</div>
+</main>
+<footer class="foot">
+<div class="titleblock">
+<div class="tb-brand"><a class="brand" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#c4ef70"/><path fill="#18200e" transform="translate(4.500 4.500) scale(.6389)" d="M2 5h8v26H2zm11 12L24 5h10L21 18l13 13H23L13 21z"/></svg><span>KitSolid</span></a><p>Phần mềm lập bản vẽ, xếp phôi và rà hồ sơ cho người dùng SOLIDWORKS.</p></div>
+<nav aria-label="Sản phẩm"><h2>Sản phẩm</h2><a href="/#tai-ve">Desktop 9.0.25</a><a href="/download/KitSolid_V9_SOLIDWORKS_Addin_Setup.zip">Add-in 9.0.48</a><a href="/mobile/">Mobile 0.8, bản thử nghiệm</a></nav>
+<nav aria-label="Tài liệu"><h2>Tài liệu</h2><a href="/huong-dan">Hướng dẫn sử dụng</a><a href="/thuc-hanh">Thực hành trên web</a><a href="/EULA.txt">Điều khoản sử dụng</a></nav>
+<div><h2>Hỗ trợ</h2><a href="mailto:hotro@kitsolid.vn">hotro@kitsolid.vn</a><p>Khi gửi lỗi, kèm phiên bản KitSolid, phiên bản SOLIDWORKS và ảnh chụp màn hình.</p></div>
+</div>
+<p class="fine">Website ghi địa chỉ IP và vị trí ước tính theo IP để thống kê lượt truy cập và lượt tải. SOLIDWORKS là nhãn hiệu của Dassault Systèmes. KitSolid là sản phẩm độc lập, không trực thuộc Dassault Systèmes.</p>
+</footer>
+<script src="/assets/js/site.js?v=cd6126c8" defer></script>
+<script type="module" src="/assets/js/guide.js?v=f4161fae"></script>
+<script src="/traffic.js?v=08e6fa67" defer></script>
+</body>
+</html>
