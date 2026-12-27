@@ -167,7 +167,7 @@ const get = `
 <tr><th scope="row">SOLIDWORKS</th><td>2020 trở lên</td></tr>
 <tr><th scope="row">RAM</th><td>8 GB, nên có 16 GB cho cụm lớn</td></tr>
 <tr><th scope="row">Ổ đĩa</th><td>Khoảng 3 GB trống</td></tr>
-<tr><th scope="row">Mạng</th><td>Cần khi kích hoạt dùng thử và khi dùng AI</td></tr>
+<tr><th scope="row">Mạng</th><td>Chỉ cần khi dùng AI</td></tr>
 </tbody>
 </table>
 </section>`;

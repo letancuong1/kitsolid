@@ -36,7 +36,7 @@ export const guides = [
     lead: 'Lần đầu mở ứng dụng, bạn có thể kích hoạt 30 ngày dùng thử. Khi đã mua, bạn nhập mã KS2 do nhà cung cấp gửi. Mã gắn với một máy và vẫn dùng được khi mất mạng.',
     need: ['KitSolid Desktop đã cài', 'Mã máy, lấy ngay trong ứng dụng', 'Mã KS2 nếu bạn đã mua giấy phép'],
     steps: [
-      { t: 'Mở mục Giấy phép', p: 'Chọn [[Giấy phép]] ở cuối thanh bên. Để dùng thử, nối mạng rồi bấm [[Kích hoạt 30 ngày miễn phí]]. Thời hạn tính từ lúc bấm, số ngày còn lại hiện ở đầu cửa sổ.', shot: ['license', 7, 578, 79, 52] },
+      { t: 'Mở mục Giấy phép', p: 'Chọn [[Giấy phép]] ở cuối thanh bên. Để dùng thử, bấm [[Kích hoạt 30 ngày miễn phí]], không cần mạng. Thời hạn tính từ lúc bấm, số ngày còn lại hiện ở đầu cửa sổ.', shot: ['license', 7, 578, 79, 52] },
       { t: 'Gửi mã máy cho nhà cung cấp', p: 'Ở khung [[Trạng thái bản quyền]], bấm [[Sao chép]] bên dưới [[Mã máy]] rồi gửi mã đó khi mua giấy phép.', shot: ['license', 145, 477, 104, 52] },
       { t: 'Dán mã KS2 và kích hoạt', p: 'Dán nguyên mã, bắt đầu bằng <code>KS2-</code>, vào ô [[Mã giấy phép]] rồi bấm [[Kích hoạt]].', shot: ['license', 377, 257, 361, 178] },
       { t: 'Đọc lại trạng thái', p: 'Bấm [[Đọc lại]]. Kiểm tra gói, ngày hết hạn và danh sách tính năng được cấp.', shot: ['license', 250, 203, 73, 34] },

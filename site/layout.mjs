@@ -18,7 +18,7 @@ export const rich = (s) => s.replace(/\[\[(.+?)\]\]/g, '<b class="ui">$1</b>');
 // Gắn mã băm nội dung vào đường dẫn để trình duyệt tải bản mới ngay khi tệp đổi.
 export function asset(url) {
   const f = path.join(DOCS, url);
-  return `${url}?v=${crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0, 8)}`;
+  return `${url}?v=${crypto.createHash('sha256').update(fs.readFileSync(f, 'latin1').replace(/\r\n/g, '\n'), 'latin1').digest('hex').slice(0, 8)}`;
 }
 
 // Đọc kích thước ảnh webp/png để ghi sẵn width và height, tránh trang bị giật khi tải.

@@ -8,15 +8,21 @@ với các điều khoản dưới đây.
    - Giấy phép được cấp cho ĐÚNG một máy tính, gắn với "mã máy" sinh ra từ
      phần cứng (UUID mainboard, serial mainboard, CPU) và đúng thời hạn ghi
      trong pass kích hoạt hoặc trong trang quản trị của nhà cung cấp.
-   - Phần mềm phải được kích hoạt bằng pass do nhà cung cấp cấp trước khi
-     sử dụng. Không có chế độ dùng thử trong bản này.
+   - Mỗi máy được kích hoạt dùng thử miễn phí một lần, trong 30 ngày.
+     Thời hạn bắt đầu khi người dùng chọn kích hoạt trên máy, kể cả khi
+     ngoại tuyến. Ứng dụng hiển thị số ngày còn lại. Nhà cung cấp có thể
+     tặng thêm ngày hoặc cấp gói trả phí.
+   - Hết thời hạn dùng thử, Phần mềm phải được kích hoạt bằng pass do nhà
+     cung cấp cấp để tiếp tục sử dụng.
    - Một giấy phép được dùng cho một người dùng trên máy đó. Không chia sẻ
      pass, không cài cho máy thứ hai nếu chưa mua thêm.
 
 2. DỮ LIỆU THU THẬP ĐỂ QUẢN LÝ BẢN QUYỀN
    - Phần mềm gửi tới máy chủ quản trị của nhà cung cấp: mã máy (chuỗi băm
      một chiều từ thông tin phần cứng), mã cài đặt, phiên bản phần mềm,
-     thời điểm kết nối và địa chỉ IP.
+     thời điểm kết nối và địa chỉ IP. Máy chủ ước tính thời gian mở ứng
+     dụng từ các lần kết nối. Báo cáo lỗi gồm nhóm lỗi và phiên bản ứng
+     dụng.
    - Mục đích: xác thực giấy phép, gia hạn, thu hồi và hỗ trợ kỹ thuật.
    - Phần mềm KHÔNG gửi nội dung mô hình, bản vẽ, tên khách hàng hay dữ liệu
      sản xuất của người dùng.
